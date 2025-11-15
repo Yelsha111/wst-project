@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Study Room - The Malvar Bat Cave</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <ul class="nav-group nav-left nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+            </ul>
+
+            <div class="nav-logo">
+                <a href="index.html"><img src="images/cafe_logo.PNG" alt="Logo" class="center-logo"></a>
+            </div>
+
+            <ul class="nav-group nav-right">
+                <li><a href="booking.html" id="book-room-nav" class="nav-link">Book a Room</a></li>
+                <li><a href="check_reservation.html" id="check-reservation-nav" class="nav-link">Check Reservation</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Booking Header -->
+    <div class="booking-header">
+        <div class="container">
+            <h1>Book a <span class="highlight">Study Room</span></h1>
+            <p>Reserve your private study space and equipment</p>
+        </div>
+    </div>
+
+    <!-- Booking Content -->
+    <div class="booking-section">
+        <div class="container">
+            
+            <!-- Alert Message -->
+            <div id="alertMessage" class="alert"></div>
+
+            <!-- Booking Form -->
+            <form id="bookingForm" class="booking-form">
+                
+                <!-- Personal Information -->
+                <div class="form-section">
+                    <h2>📋 Personal Information</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="studentId">Student ID <span class="required">*</span></label>
+                            <input type="text" id="studentId" name="studentId" placeholder="e.g., 2021123456" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="fullName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Juan Dela Cruz" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="student@g.batstate-u.edu.ph" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="09123456789" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reservation Details -->
+                <div class="form-section">
+                    <h2>📅 Reservation Details</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="reservationType">Reservation Type <span class="required">*</span></label>
+                            <select id="reservationType" name="reservationType" required>
+                                <option value="">Select Type</option>
+                                <option value="Study">Study (Shareable, max 20 pax total)</option>
+                                <option value="Function">Function (Exclusive, max 20 pax)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="numberOfPax">Number of Persons <span class="required">*</span></label>
+                            <input type="number" id="numberOfPax" name="numberOfPax" min="1" max="20" placeholder="1-20" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date <span class="required">*</span></label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="startTime">Start Time <span class="required">*</span></label>
+                            <input type="time" id="startTime" name="startTime" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="hours">Number of Hours <span class="required">*</span></label>
+                            <input type="number" id="hours" name="hours" min="1" max="12" placeholder="2" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Equipment Rental -->
+                <div class="form-section">
+                    <h2>🎵 Equipment Rental (Optional)</h2>
+                    <div class="equipment-options">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="projector" name="projector" value="150">
+                            <label for="projector">
+                                <strong>Projector</strong><br>
+                                <span class="equipment-rate">₱150 per hour - HD projector for presentations</span>
+                            </label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="speaker" name="speaker" value="150">
+                            <label for="speaker">
+                                <strong>Speaker & Microphone</strong><br>
+                                <span class="equipment-rate">₱150 per hour - Professional audio system</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>📤</span> Submit Reservation
+                </button>
+            </form>
+
+            <!-- Pricing Information -->
+            <div class="pricing-info">
+                <h2>Pricing Information</h2>
+                <div class="pricing-grid">
+                    <div class="pricing-item">
+                        <h3>Base Hourly Rate</h3>
+                        <p>₱50.00 per hour</p>
+                    </div>
+                    <div class="pricing-item">
+                        <h3>Minimum Fee</h3>
+                        <p>₱75.00 (< 2 hours)</p>
+                    </div>
+                    <div class="pricing-item">
+                        <h3>Projector Rental</h3>
+                        <p>₱150.00 per hour</p>
+                    </div>
+                    <div class="pricing-item">
+                        <h3>Speaker & Mic Rental</h3>
+                        <p>₱150.00 per hour</p>
+                    </div>
+                </div>
+                <div class="note-box">
+                    <p>
+                        <strong style="color: var(--accent-orange);">Operating Hours:</strong> 1:00 PM - 1:00 AM Daily<br>
+                        <strong style="color: var(--accent-orange);">Note:</strong> All reservations are subject to admin approval. 
+                        Study reservations may overlap if total capacity doesn't exceed 20 persons. 
+                        Function reservations are exclusive and require the entire room.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="30" height="30" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 5C15 5 12 8 10 12C8 8 5 5 5 5C5 5 8 15 8 20C8 25 12 30 20 30C28 30 32 25 32 20C32 15 35 5 35 5C35 5 32 8 30 12C28 8 25 5 20 5Z" fill="#f39c4e"/>
+                            <circle cx="20" cy="35" r="3" fill="#f39c4e"/>
+                        </svg>
+                        <span>The Malvar Bat Cave</span>
+                    </div>
+                    <p>Your go-to spot for late-night studying and premium coffee</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="booking.html">Book a Room</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Batangas State University Area, Malvar</p>
+                    <p>Open Late for Your Study Sessions</p>
+                    <p>Contact: Nina Sy</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 The Malvar Bat Cave Cafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/booking.js"></script>
+</body>
+</html>

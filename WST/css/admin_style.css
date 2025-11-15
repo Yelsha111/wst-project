@@ -1,0 +1,165 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Login Page */
+body {
+    background: #0D0D0D;
+    color: #F5EDED;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: #1E1E2A;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(233, 69, 96, 0.5);
+    width: 350px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #E94560;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #E94560;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background-color: #1E2A78;
+}
+
+.error {
+    color: #FF6B6B;
+    margin-bottom: 15px;
+}
+
+/* Dashboard */
+body {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #1E1E2A;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: #E94560;
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 20px;
+}
+
+.sidebar ul li a {
+    color: #F5EDED;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #E94560;
+    color: #fff;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+    background: #0D0D0D;
+}
+
+.main-content h1 {
+    margin-bottom: 20px;
+    color: #E94560;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background-color: #1E2A78;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background-color: #1E1E2A;
+}
+
+button.approve {
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button.reject {
+    background-color: #FF6B6B;
+    color: #fff;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button.cancel {
+    background-color: #FFC107;
+    color: #000;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}

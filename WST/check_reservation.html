@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Reservation | Malvar Bat Cave Café</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-inner">
+            <ul class="nav-group nav-left nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+            </ul>
+
+            <div class="nav-logo">
+                <a href="index.html"><img src="images/cafe_logo.PNG" alt="Logo" class="center-logo"></a>
+            </div>
+
+            <ul class="nav-group nav-right">
+                <li><a href="booking.html" id="book-room-nav" class="nav-link">Book Room</a></li>
+                <li><a href="check_reservation.html" id="check-reservation-nav" class="nav-link">Check Reservation</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="wrapper">
+        <section class="sections">
+            <div class="card">
+                <h3>Lookup Reservation</h3>
+                <form id="checkReservationForm" class="form-inline">
+                    <input type="email" id="email" placeholder="you@studentmail.com" required>
+                    <input type="text" id="reference" placeholder="Reference Code" required>
+                    <button class="btn btn-outline" type="submit">Check Status</button>
+                </form>
+            </div>
+
+            <div id="reservationResult" class="card" style="display:none; margin-top:1rem;">
+                <h3>Status: <span id="statusChip" class="status-chip pending">Pending</span></h3>
+                <p><strong>Reference:</strong> <span id="refCode"></span></p>
+                <p><strong>Full Name:</strong> <span id="fullName"></span></p>
+                <p><strong>Email:</strong> <span id="emailDisplay"></span></p>
+                <p><strong>Date:</strong> <span id="resDate"></span></p>
+                <p><strong>Start Time:</strong> <span id="startTime"></span></p>
+                <p><strong>Persons:</strong> <span id="persons"></span></p>
+                <p><strong>Total Cost:</strong> ₱<span id="totalCost"></span></p>
+            </div>
+            
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
